@@ -1,4 +1,4 @@
-# sentinel-agent
+# secure-bedrock-agent
 
 A read-only AI assistant for on-call engineers. It answers questions from runbooks and cites the source document, so you get to the right troubleshooting steps faster.
 
